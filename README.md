@@ -122,7 +122,7 @@ erDiagram
     inscricoes ||--o{ pagamentos : "gera"
 ```
 
-**clientes**: `id` (PK), `nome` (obrigatório), `email` (obrigatório, único), `telefone`, `data_nascimento`, `data_inscricao` (por omissão, hoje).
+**clientes**: `id` (PK), `nome` (obrigatório), `email` (obrigatório, único), `telefone`, `data_nascimento`, `data_inscricao` (obrigatório, hoje).
 
 **planos**: `id` (PK), `nome` (obrigatório, único), `preco_mensal` (obrigatório), `descricao`.
 
@@ -140,7 +140,7 @@ Opção: 1  → 1
 Nome: Ana Silva
 Email: ana.silva@exemplo.pt
 Telefone (opcional): 912345678
-Data de nascimento AAAA-MM-DD (opcional): 1995-05-20
+Data de nascimento AAAA-MM-DD: 1995-05-20
 [OK] Cliente registado com o ID 1.
 ```
 
@@ -174,8 +174,8 @@ Sessões completas, com todos os casos de sucesso e de erro, estão em `docs/evi
 
 | Problema | Solução |
 |----------|---------|
-| O projeto começou planeado para MySQL (exigia servidor e `config.py` com credenciais). | Passou a usar SQLite, sem servidor nem instalação. O esquema ficou em `db.py` (`criar_tabelas`). |
-| No SQLite as chaves estrangeiras vêm desativadas, pelo que `ON DELETE CASCADE` e `RESTRICT` não funcionavam. | `PRAGMA foreign_keys = ON` em cada ligação (`get_connection`). |
+| O projeto começou planeado para MySQL (precisava de servidor e `config.py` com credenciais). | Passou a usar SQLite, sem servidor nem instalação. O esquema ficou em `db.py` (`criar_tabelas`). |
+| No SQLite as chaves estrangeiras vêm desativadas, então `ON DELETE CASCADE` e `RESTRICT` não funcionavam. | `PRAGMA foreign_keys = ON` em cada ligação (`get_connection`). |
 | `criar_tabelas()` era chamada ao importar `db.py`, alterando a base de dados real até durante os testes. | A chamada passou para `main.py`; os testes usam uma base de dados temporária. |
 | Gerar mensalidades duas vezes duplicava cobranças. | `UNIQUE (inscricao_id, mes_referencia)` e `INSERT OR IGNORE`; repetir o mês cria 0 registos. |
 | Os números (IDs) das mensalidades saltavam após tentativas ignoradas. | Comportamento normal do `AUTOINCREMENT` no SQLite; os IDs são identificadores e não contadores. |
