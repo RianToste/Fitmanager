@@ -9,8 +9,8 @@ Sistema de gestão de ginásio em Python, com interface em linha de comandos e b
 | **Projeto** | Fitmanager |
 | **Módulo** | 15 – Especificação, Desenvolvimento, Testes e Documentação |
 | **Autores** | Rian Toste e Fábio Ferreira |
-| **Turma** | [indicar turma] |
-| **Versão** | 1.0.0 |
+| **Turma** | TIG 3 |
+| **Versão** | 1.1.2 |
 | **Repositório** | https://github.com/RianToste/Fitmanager |
 
 ## 2. Descrição e objetivo
