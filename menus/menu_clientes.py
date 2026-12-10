@@ -20,12 +20,11 @@ def inserir_cliente():
 
 
 def listar_clientes():
-    """Lista todos os clientes registados."""
     mostrar_clientes(cliente_service.listar_clientes())
 
 
 def pesquisar_cliente():
-    """Pesquisa clientes por parte do nome ou do email."""
+    """Pesquisa clientes por nome ou por email."""
     termo = pedir("Nome ou email a pesquisar")
     mostrar_clientes(cliente_service.pesquisar_clientes(termo))
 

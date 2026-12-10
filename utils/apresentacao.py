@@ -1,10 +1,8 @@
 def titulo(texto):
-    """Imprime um título destacado."""
     print(f"\n{'=' * 50}\n  {texto}\n{'=' * 50}")
 
 
 def formatar_euro(valor):
-    """Formata um valor monetário com duas casas decimais e o símbolo €."""
     return f"{valor:.2f} €"
 
 
