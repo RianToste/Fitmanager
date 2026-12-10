@@ -1,0 +1,282 @@
+EVIDÊNCIA: Gestão de clientes (R2, R3, R4, R5, R6, R7, R10)
+Inserção válida e inválida, email duplicado, listagem, pesquisa, alteração, eliminação com confirmação.
+Execução real do programa (python main.py) com respostas simuladas; o texto a seguir a cada pergunta é o que o utilizador escreveu.
+Data de execução: 2026-12-09
+------------------------------------------------------------
+
+==================================================
+  FITMANAGER - GESTÃO DE GINÁSIO
+==================================================
+  1 - Clientes
+  2 - Planos
+  3 - Inscrições
+  4 - Mensalidades e pagamentos
+  5 - Relatórios
+  0 - Sair
+Opção: 1
+
+==================================================
+  GESTÃO DE CLIENTES
+==================================================
+  1 - Inserir cliente
+  2 - Listar clientes
+  3 - Pesquisar cliente
+  4 - Alterar cliente
+  5 - Eliminar cliente
+  0 - Voltar
+Opção: 1
+Nome: A
+[ERRO] O nome deve ter entre 2 e 100 caracteres.
+Nome: Ana Silva
+Email: ana-invalido
+[ERRO] Email inválido. Exemplo: nome@dominio.pt
+Email: ana.silva@exemplo.pt
+Telefone (opcional): 123
+[ERRO] Telefone inválido. Use 9 a 15 dígitos (ex.: 912345678).
+Telefone (opcional): 912345678
+Data de nascimento AAAA-MM-DD (opcional): 2999-01-01
+[ERRO] A data de nascimento não pode ser no futuro.
+Data de nascimento AAAA-MM-DD (opcional): 1995-05-20
+[OK] Cliente registado com o ID 1.
+
+==================================================
+  GESTÃO DE CLIENTES
+==================================================
+  1 - Inserir cliente
+  2 - Listar clientes
+  3 - Pesquisar cliente
+  4 - Alterar cliente
+  5 - Eliminar cliente
+  0 - Voltar
+Opção: 1
+Nome: Bruno Costa
+Email: bruno.costa@exemplo.pt
+Telefone (opcional): 
+Data de nascimento AAAA-MM-DD (opcional): 
+[OK] Cliente registado com o ID 2.
+
+==================================================
+  GESTÃO DE CLIENTES
+==================================================
+  1 - Inserir cliente
+  2 - Listar clientes
+  3 - Pesquisar cliente
+  4 - Alterar cliente
+  5 - Eliminar cliente
+  0 - Voltar
+Opção: 1
+Nome: Carla Mendes
+Email: ana.silva@exemplo.pt
+Telefone (opcional): 
+Data de nascimento AAAA-MM-DD (opcional): 
+[ERRO] Ao registar cliente: Já existe um cliente com esse email.
+
+==================================================
+  GESTÃO DE CLIENTES
+==================================================
+  1 - Inserir cliente
+  2 - Listar clientes
+  3 - Pesquisar cliente
+  4 - Alterar cliente
+  5 - Eliminar cliente
+  0 - Voltar
+Opção: 1
+Nome: Carla Mendes
+Email: carla.mendes@exemplo.pt
+Telefone (opcional): 934567890
+Data de nascimento AAAA-MM-DD (opcional): 2001-03-14
+[OK] Cliente registado com o ID 3.
+
+==================================================
+  GESTÃO DE CLIENTES
+==================================================
+  1 - Inserir cliente
+  2 - Listar clientes
+  3 - Pesquisar cliente
+  4 - Alterar cliente
+  5 - Eliminar cliente
+  0 - Voltar
+Opção: 1
+Nome: Daniel Rocha
+Email: daniel.rocha@exemplo.pt
+Telefone (opcional): 
+Data de nascimento AAAA-MM-DD (opcional): 
+[OK] Cliente registado com o ID 4.
+
+==================================================
+  GESTÃO DE CLIENTES
+==================================================
+  1 - Inserir cliente
+  2 - Listar clientes
+  3 - Pesquisar cliente
+  4 - Alterar cliente
+  5 - Eliminar cliente
+  0 - Voltar
+Opção: 2
+ID  Nome          Email                    Telefone   Nascimento  Inscrição
+--  ------------  -----------------------  ---------  ----------  ----------
+1   Ana Silva     ana.silva@exemplo.pt     912345678  1995-05-20  2026-12-09
+2   Bruno Costa   bruno.costa@exemplo.pt   -          -           2026-12-09
+3   Carla Mendes  carla.mendes@exemplo.pt  934567890  2001-03-14  2026-12-09
+4   Daniel Rocha  daniel.rocha@exemplo.pt  -          -           2026-12-09
+
+Total: 4 registo(s).
+
+==================================================
+  GESTÃO DE CLIENTES
+==================================================
+  1 - Inserir cliente
+  2 - Listar clientes
+  3 - Pesquisar cliente
+  4 - Alterar cliente
+  5 - Eliminar cliente
+  0 - Voltar
+Opção: 3
+Nome ou email a pesquisar: bruno
+ID  Nome         Email                   Telefone  Nascimento  Inscrição
+--  -----------  ----------------------  --------  ----------  ----------
+2   Bruno Costa  bruno.costa@exemplo.pt  -         -           2026-12-09
+
+Total: 1 registo(s).
+
+==================================================
+  GESTÃO DE CLIENTES
+==================================================
+  1 - Inserir cliente
+  2 - Listar clientes
+  3 - Pesquisar cliente
+  4 - Alterar cliente
+  5 - Eliminar cliente
+  0 - Voltar
+Opção: 3
+Nome ou email a pesquisar: zzz
+Sem registos para apresentar.
+
+==================================================
+  GESTÃO DE CLIENTES
+==================================================
+  1 - Inserir cliente
+  2 - Listar clientes
+  3 - Pesquisar cliente
+  4 - Alterar cliente
+  5 - Eliminar cliente
+  0 - Voltar
+Opção: 4
+ID do cliente: abc
+[ERRO] Introduza um número inteiro positivo.
+ID do cliente: 2
+Nome [Bruno Costa]: 
+Email [bruno.costa@exemplo.pt]: 
+Telefone: 965432109
+Data de nascimento: 
+[OK] Cliente atualizado com sucesso.
+
+==================================================
+  GESTÃO DE CLIENTES
+==================================================
+  1 - Inserir cliente
+  2 - Listar clientes
+  3 - Pesquisar cliente
+  4 - Alterar cliente
+  5 - Eliminar cliente
+  0 - Voltar
+Opção: 4
+ID do cliente: 99
+[ERRO] Cliente não encontrado.
+
+==================================================
+  GESTÃO DE CLIENTES
+==================================================
+  1 - Inserir cliente
+  2 - Listar clientes
+  3 - Pesquisar cliente
+  4 - Alterar cliente
+  5 - Eliminar cliente
+  0 - Voltar
+Opção: 5
+ID do cliente: 4
+Eliminar 'Daniel Rocha' e todas as suas inscrições e pagamentos? (s/n): x
+[ERRO] Responda apenas com 's' ou 'n'.
+Eliminar 'Daniel Rocha' e todas as suas inscrições e pagamentos? (s/n): n
+Operação cancelada.
+
+==================================================
+  GESTÃO DE CLIENTES
+==================================================
+  1 - Inserir cliente
+  2 - Listar clientes
+  3 - Pesquisar cliente
+  4 - Alterar cliente
+  5 - Eliminar cliente
+  0 - Voltar
+Opção: 5
+ID do cliente: 4
+Eliminar 'Daniel Rocha' e todas as suas inscrições e pagamentos? (s/n): s
+[OK] Cliente eliminado com sucesso.
+
+==================================================
+  GESTÃO DE CLIENTES
+==================================================
+  1 - Inserir cliente
+  2 - Listar clientes
+  3 - Pesquisar cliente
+  4 - Alterar cliente
+  5 - Eliminar cliente
+  0 - Voltar
+Opção: 5
+ID do cliente: 4
+[ERRO] Cliente não encontrado.
+
+==================================================
+  GESTÃO DE CLIENTES
+==================================================
+  1 - Inserir cliente
+  2 - Listar clientes
+  3 - Pesquisar cliente
+  4 - Alterar cliente
+  5 - Eliminar cliente
+  0 - Voltar
+Opção: 2
+ID  Nome          Email                    Telefone   Nascimento  Inscrição
+--  ------------  -----------------------  ---------  ----------  ----------
+1   Ana Silva     ana.silva@exemplo.pt     912345678  1995-05-20  2026-12-09
+2   Bruno Costa   bruno.costa@exemplo.pt   965432109  -           2026-12-09
+3   Carla Mendes  carla.mendes@exemplo.pt  934567890  2001-03-14  2026-12-09
+
+Total: 3 registo(s).
+
+==================================================
+  GESTÃO DE CLIENTES
+==================================================
+  1 - Inserir cliente
+  2 - Listar clientes
+  3 - Pesquisar cliente
+  4 - Alterar cliente
+  5 - Eliminar cliente
+  0 - Voltar
+Opção: 9
+[ERRO] Opção inválida. Escolha um número do menu.
+
+==================================================
+  GESTÃO DE CLIENTES
+==================================================
+  1 - Inserir cliente
+  2 - Listar clientes
+  3 - Pesquisar cliente
+  4 - Alterar cliente
+  5 - Eliminar cliente
+  0 - Voltar
+Opção: 0
+
+==================================================
+  FITMANAGER - GESTÃO DE GINÁSIO
+==================================================
+  1 - Clientes
+  2 - Planos
+  3 - Inscrições
+  4 - Mensalidades e pagamentos
+  5 - Relatórios
+  0 - Sair
+Opção: 0
+
+Até breve!

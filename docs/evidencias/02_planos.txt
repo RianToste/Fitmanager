@@ -1,0 +1,188 @@
+EVIDÊNCIA: Gestão de planos (R3, R4, R5, R6, R7, R10)
+Inserção, preço inválido, nome duplicado, alteração e eliminação de planos.
+Execução real do programa (python main.py) com respostas simuladas; o texto a seguir a cada pergunta é o que o utilizador escreveu.
+Data de execução: 2026-12-09
+------------------------------------------------------------
+
+==================================================
+  FITMANAGER - GESTÃO DE GINÁSIO
+==================================================
+  1 - Clientes
+  2 - Planos
+  3 - Inscrições
+  4 - Mensalidades e pagamentos
+  5 - Relatórios
+  0 - Sair
+Opção: 2
+
+==================================================
+  GESTÃO DE PLANOS
+==================================================
+  1 - Inserir plano
+  2 - Listar planos
+  3 - Alterar plano
+  4 - Eliminar plano
+  0 - Voltar
+Opção: 1
+Nome do plano: Básico
+Preço mensal (€): abc
+[ERRO] Preço inválido. Introduza um número (ex.: 29.90).
+Preço mensal (€): -5
+[ERRO] O preço deve ser maior que 0 e no máximo 9999.99.
+Preço mensal (€): 19,90
+Descrição (opcional): Sala de musculação
+[OK] Plano registado com o ID 1.
+
+==================================================
+  GESTÃO DE PLANOS
+==================================================
+  1 - Inserir plano
+  2 - Listar planos
+  3 - Alterar plano
+  4 - Eliminar plano
+  0 - Voltar
+Opção: 1
+Nome do plano: Standard
+Preço mensal (€): 29.90
+Descrição (opcional): Musculação e aulas de grupo
+[OK] Plano registado com o ID 2.
+
+==================================================
+  GESTÃO DE PLANOS
+==================================================
+  1 - Inserir plano
+  2 - Listar planos
+  3 - Alterar plano
+  4 - Eliminar plano
+  0 - Voltar
+Opção: 1
+Nome do plano: Premium
+Preço mensal (€): 44.90
+Descrição (opcional): 
+[OK] Plano registado com o ID 3.
+
+==================================================
+  GESTÃO DE PLANOS
+==================================================
+  1 - Inserir plano
+  2 - Listar planos
+  3 - Alterar plano
+  4 - Eliminar plano
+  0 - Voltar
+Opção: 1
+Nome do plano: Básico
+Preço mensal (€): 10
+Descrição (opcional): 
+[ERRO] Ao registar plano: Já existe um plano com esse nome.
+
+==================================================
+  GESTÃO DE PLANOS
+==================================================
+  1 - Inserir plano
+  2 - Listar planos
+  3 - Alterar plano
+  4 - Eliminar plano
+  0 - Voltar
+Opção: 1
+Nome do plano: Teste
+Preço mensal (€): 9.90
+Descrição (opcional): 
+[OK] Plano registado com o ID 4.
+
+==================================================
+  GESTÃO DE PLANOS
+==================================================
+  1 - Inserir plano
+  2 - Listar planos
+  3 - Alterar plano
+  4 - Eliminar plano
+  0 - Voltar
+Opção: 2
+ID  Plano     Preço mensal  Descrição
+--  --------  ------------  ---------------------------
+4   Teste     9.90 €        -
+1   Básico    19.90 €       Sala de musculação
+2   Standard  29.90 €       Musculação e aulas de grupo
+3   Premium   44.90 €       -
+
+Total: 4 registo(s).
+
+==================================================
+  GESTÃO DE PLANOS
+==================================================
+  1 - Inserir plano
+  2 - Listar planos
+  3 - Alterar plano
+  4 - Eliminar plano
+  0 - Voltar
+Opção: 3
+ID do plano: 1
+Nome do plano [Básico]: 
+Preço mensal (€) [19.9]: 21.90
+Descrição [Sala de musculação]: 
+[OK] Plano atualizado com sucesso.
+
+==================================================
+  GESTÃO DE PLANOS
+==================================================
+  1 - Inserir plano
+  2 - Listar planos
+  3 - Alterar plano
+  4 - Eliminar plano
+  0 - Voltar
+Opção: 4
+ID do plano: 4
+Eliminar o plano 'Teste'? (s/n): s
+[OK] Plano eliminado com sucesso.
+
+==================================================
+  GESTÃO DE PLANOS
+==================================================
+  1 - Inserir plano
+  2 - Listar planos
+  3 - Alterar plano
+  4 - Eliminar plano
+  0 - Voltar
+Opção: 4
+ID do plano: 99
+[ERRO] Plano não encontrado.
+
+==================================================
+  GESTÃO DE PLANOS
+==================================================
+  1 - Inserir plano
+  2 - Listar planos
+  3 - Alterar plano
+  4 - Eliminar plano
+  0 - Voltar
+Opção: 2
+ID  Plano     Preço mensal  Descrição
+--  --------  ------------  ---------------------------
+1   Básico    21.90 €       Sala de musculação
+2   Standard  29.90 €       Musculação e aulas de grupo
+3   Premium   44.90 €       -
+
+Total: 3 registo(s).
+
+==================================================
+  GESTÃO DE PLANOS
+==================================================
+  1 - Inserir plano
+  2 - Listar planos
+  3 - Alterar plano
+  4 - Eliminar plano
+  0 - Voltar
+Opção: 0
+
+==================================================
+  FITMANAGER - GESTÃO DE GINÁSIO
+==================================================
+  1 - Clientes
+  2 - Planos
+  3 - Inscrições
+  4 - Mensalidades e pagamentos
+  5 - Relatórios
+  0 - Sair
+Opção: 0
+
+Até breve!

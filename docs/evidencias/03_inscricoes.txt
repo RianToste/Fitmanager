@@ -1,0 +1,318 @@
+EVIDÊNCIA: Gestão de inscrições (R3 a R7, R10)
+Regras de negócio: uma inscrição ativa por cliente, alteração de plano, fim de inscrição, plano com inscrições não eliminável.
+Execução real do programa (python main.py) com respostas simuladas; o texto a seguir a cada pergunta é o que o utilizador escreveu.
+Data de execução: 2026-12-09
+------------------------------------------------------------
+
+==================================================
+  FITMANAGER - GESTÃO DE GINÁSIO
+==================================================
+  1 - Clientes
+  2 - Planos
+  3 - Inscrições
+  4 - Mensalidades e pagamentos
+  5 - Relatórios
+  0 - Sair
+Opção: 3
+
+==================================================
+  GESTÃO DE INSCRIÇÕES
+==================================================
+  1 - Inscrever cliente num plano
+  2 - Listar todas as inscrições
+  3 - Listar inscrições ativas
+  4 - Alterar plano de uma inscrição
+  5 - Terminar inscrição
+  6 - Eliminar inscrição
+  0 - Voltar
+Opção: 1
+ID do cliente: 1
+ID do plano: 2
+Data de início AAAA-MM-DD [2026-12-09]: 2026-10-05
+[OK] Inscrição registada com o ID 1.
+
+==================================================
+  GESTÃO DE INSCRIÇÕES
+==================================================
+  1 - Inscrever cliente num plano
+  2 - Listar todas as inscrições
+  3 - Listar inscrições ativas
+  4 - Alterar plano de uma inscrição
+  5 - Terminar inscrição
+  6 - Eliminar inscrição
+  0 - Voltar
+Opção: 1
+ID do cliente: 2
+ID do plano: 1
+Data de início AAAA-MM-DD [2026-12-09]: 2026-10-05
+[OK] Inscrição registada com o ID 2.
+
+==================================================
+  GESTÃO DE INSCRIÇÕES
+==================================================
+  1 - Inscrever cliente num plano
+  2 - Listar todas as inscrições
+  3 - Listar inscrições ativas
+  4 - Alterar plano de uma inscrição
+  5 - Terminar inscrição
+  6 - Eliminar inscrição
+  0 - Voltar
+Opção: 1
+ID do cliente: 3
+ID do plano: 3
+Data de início AAAA-MM-DD [2026-12-09]: 2026-10-05
+[OK] Inscrição registada com o ID 3.
+
+==================================================
+  GESTÃO DE INSCRIÇÕES
+==================================================
+  1 - Inscrever cliente num plano
+  2 - Listar todas as inscrições
+  3 - Listar inscrições ativas
+  4 - Alterar plano de uma inscrição
+  5 - Terminar inscrição
+  6 - Eliminar inscrição
+  0 - Voltar
+Opção: 1
+ID do cliente: 1
+ID do plano: 1
+Data de início AAAA-MM-DD [2026-12-09]: 2026-11-01
+[ERRO] O cliente já tem uma inscrição ativa. Termine-a antes de criar outra.
+
+==================================================
+  GESTÃO DE INSCRIÇÕES
+==================================================
+  1 - Inscrever cliente num plano
+  2 - Listar todas as inscrições
+  3 - Listar inscrições ativas
+  4 - Alterar plano de uma inscrição
+  5 - Terminar inscrição
+  6 - Eliminar inscrição
+  0 - Voltar
+Opção: 1
+ID do cliente: 99
+ID do plano: 1
+Data de início AAAA-MM-DD [2026-12-09]: 
+[ERRO] Cliente não encontrado.
+
+==================================================
+  GESTÃO DE INSCRIÇÕES
+==================================================
+  1 - Inscrever cliente num plano
+  2 - Listar todas as inscrições
+  3 - Listar inscrições ativas
+  4 - Alterar plano de uma inscrição
+  5 - Terminar inscrição
+  6 - Eliminar inscrição
+  0 - Voltar
+Opção: 1
+ID do cliente: 2
+ID do plano: 2
+Data de início AAAA-MM-DD [2026-12-09]: 2026-13-45
+[ERRO] Data inválida. Use o formato AAAA-MM-DD (ex.: 2026-12-31).
+Data de início AAAA-MM-DD [2026-12-09]: 2026-10-05
+[ERRO] O cliente já tem uma inscrição ativa. Termine-a antes de criar outra.
+
+==================================================
+  GESTÃO DE INSCRIÇÕES
+==================================================
+  1 - Inscrever cliente num plano
+  2 - Listar todas as inscrições
+  3 - Listar inscrições ativas
+  4 - Alterar plano de uma inscrição
+  5 - Terminar inscrição
+  6 - Eliminar inscrição
+  0 - Voltar
+Opção: 2
+ID  Cliente       Plano     Início      Fim  Estado
+--  ------------  --------  ----------  ---  ------
+1   Ana Silva     Standard  2026-10-05  -    ativa
+2   Bruno Costa   Básico    2026-10-05  -    ativa
+3   Carla Mendes  Premium   2026-10-05  -    ativa
+
+Total: 3 registo(s).
+
+==================================================
+  GESTÃO DE INSCRIÇÕES
+==================================================
+  1 - Inscrever cliente num plano
+  2 - Listar todas as inscrições
+  3 - Listar inscrições ativas
+  4 - Alterar plano de uma inscrição
+  5 - Terminar inscrição
+  6 - Eliminar inscrição
+  0 - Voltar
+Opção: 4
+ID da inscrição: 3
+ID do novo plano: 2
+[OK] Plano da inscrição alterado com sucesso.
+
+==================================================
+  GESTÃO DE INSCRIÇÕES
+==================================================
+  1 - Inscrever cliente num plano
+  2 - Listar todas as inscrições
+  3 - Listar inscrições ativas
+  4 - Alterar plano de uma inscrição
+  5 - Terminar inscrição
+  6 - Eliminar inscrição
+  0 - Voltar
+Opção: 4
+ID da inscrição: 3
+ID do novo plano: 99
+[ERRO] Plano não encontrado.
+
+==================================================
+  GESTÃO DE INSCRIÇÕES
+==================================================
+  1 - Inscrever cliente num plano
+  2 - Listar todas as inscrições
+  3 - Listar inscrições ativas
+  4 - Alterar plano de uma inscrição
+  5 - Terminar inscrição
+  6 - Eliminar inscrição
+  0 - Voltar
+Opção: 5
+ID da inscrição: 3
+Data de fim AAAA-MM-DD [2026-12-09]: 2999-01-01
+[ERRO] A data não pode ser no futuro.
+Data de fim AAAA-MM-DD [2026-12-09]: 2025-01-01
+[ERRO] A data de fim não pode ser anterior à data de início.
+
+==================================================
+  GESTÃO DE INSCRIÇÕES
+==================================================
+  1 - Inscrever cliente num plano
+  2 - Listar todas as inscrições
+  3 - Listar inscrições ativas
+  4 - Alterar plano de uma inscrição
+  5 - Terminar inscrição
+  6 - Eliminar inscrição
+  0 - Voltar
+Opção: 5
+ID da inscrição: 3
+Data de fim AAAA-MM-DD [2026-12-09]: 2026-12-02
+[OK] Inscrição terminada com sucesso.
+
+==================================================
+  GESTÃO DE INSCRIÇÕES
+==================================================
+  1 - Inscrever cliente num plano
+  2 - Listar todas as inscrições
+  3 - Listar inscrições ativas
+  4 - Alterar plano de uma inscrição
+  5 - Terminar inscrição
+  6 - Eliminar inscrição
+  0 - Voltar
+Opção: 1
+ID do cliente: 3
+ID do plano: 3
+Data de início AAAA-MM-DD [2026-12-09]: 2026-12-01
+[OK] Inscrição registada com o ID 4.
+
+==================================================
+  GESTÃO DE INSCRIÇÕES
+==================================================
+  1 - Inscrever cliente num plano
+  2 - Listar todas as inscrições
+  3 - Listar inscrições ativas
+  4 - Alterar plano de uma inscrição
+  5 - Terminar inscrição
+  6 - Eliminar inscrição
+  0 - Voltar
+Opção: 3
+ID  Cliente       Plano     Início      Fim  Estado
+--  ------------  --------  ----------  ---  ------
+1   Ana Silva     Standard  2026-10-05  -    ativa
+2   Bruno Costa   Básico    2026-10-05  -    ativa
+4   Carla Mendes  Premium   2026-12-01  -    ativa
+
+Total: 3 registo(s).
+
+==================================================
+  GESTÃO DE INSCRIÇÕES
+==================================================
+  1 - Inscrever cliente num plano
+  2 - Listar todas as inscrições
+  3 - Listar inscrições ativas
+  4 - Alterar plano de uma inscrição
+  5 - Terminar inscrição
+  6 - Eliminar inscrição
+  0 - Voltar
+Opção: 6
+ID da inscrição: 1
+Eliminar a inscrição de 'Ana Silva' e os seus pagamentos? (s/n): n
+Operação cancelada.
+
+==================================================
+  GESTÃO DE INSCRIÇÕES
+==================================================
+  1 - Inscrever cliente num plano
+  2 - Listar todas as inscrições
+  3 - Listar inscrições ativas
+  4 - Alterar plano de uma inscrição
+  5 - Terminar inscrição
+  6 - Eliminar inscrição
+  0 - Voltar
+Opção: 6
+ID da inscrição: 99
+[ERRO] Inscrição não encontrada.
+
+==================================================
+  GESTÃO DE INSCRIÇÕES
+==================================================
+  1 - Inscrever cliente num plano
+  2 - Listar todas as inscrições
+  3 - Listar inscrições ativas
+  4 - Alterar plano de uma inscrição
+  5 - Terminar inscrição
+  6 - Eliminar inscrição
+  0 - Voltar
+Opção: 0
+
+==================================================
+  FITMANAGER - GESTÃO DE GINÁSIO
+==================================================
+  1 - Clientes
+  2 - Planos
+  3 - Inscrições
+  4 - Mensalidades e pagamentos
+  5 - Relatórios
+  0 - Sair
+Opção: 2
+
+==================================================
+  GESTÃO DE PLANOS
+==================================================
+  1 - Inserir plano
+  2 - Listar planos
+  3 - Alterar plano
+  4 - Eliminar plano
+  0 - Voltar
+Opção: 4
+ID do plano: 2
+Eliminar o plano 'Standard'? (s/n): s
+[ERRO] Não foi possível eliminar o plano: Operação não permitida: existem registos associados.
+
+==================================================
+  GESTÃO DE PLANOS
+==================================================
+  1 - Inserir plano
+  2 - Listar planos
+  3 - Alterar plano
+  4 - Eliminar plano
+  0 - Voltar
+Opção: 0
+
+==================================================
+  FITMANAGER - GESTÃO DE GINÁSIO
+==================================================
+  1 - Clientes
+  2 - Planos
+  3 - Inscrições
+  4 - Mensalidades e pagamentos
+  5 - Relatórios
+  0 - Sair
+Opção: 0
+
+Até breve!

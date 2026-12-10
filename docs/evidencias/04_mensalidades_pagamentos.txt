@@ -1,0 +1,352 @@
+EVIDÊNCIA: Mensalidades e pagamentos (R3 a R7, R10)
+Geração de mensalidades sem duplicados, registo e anulação de pagamentos, filtros e eliminação.
+Execução real do programa (python main.py) com respostas simuladas; o texto a seguir a cada pergunta é o que o utilizador escreveu.
+Data de execução: 2026-12-09
+------------------------------------------------------------
+
+==================================================
+  FITMANAGER - GESTÃO DE GINÁSIO
+==================================================
+  1 - Clientes
+  2 - Planos
+  3 - Inscrições
+  4 - Mensalidades e pagamentos
+  5 - Relatórios
+  0 - Sair
+Opção: 4
+
+==================================================
+  MENSALIDADES E PAGAMENTOS
+==================================================
+  1 - Gerar mensalidades do mês
+  2 - Listar mensalidades pendentes
+  3 - Registar pagamento
+  4 - Anular pagamento
+  5 - Listar pagamentos
+  6 - Eliminar mensalidade pendente
+  0 - Voltar
+Opção: 1
+Mês AAAA-MM [2026-12]: 2026-13
+[ERRO] Mês inválido. Use o formato AAAA-MM (ex.: 2026-12).
+Mês AAAA-MM [2026-12]: 2026-11
+[OK] 2 mensalidade(s) gerada(s) para 2026-11.
+
+==================================================
+  MENSALIDADES E PAGAMENTOS
+==================================================
+  1 - Gerar mensalidades do mês
+  2 - Listar mensalidades pendentes
+  3 - Registar pagamento
+  4 - Anular pagamento
+  5 - Listar pagamentos
+  6 - Eliminar mensalidade pendente
+  0 - Voltar
+Opção: 1
+Mês AAAA-MM [2026-12]: 
+[OK] 3 mensalidade(s) gerada(s) para 2026-12.
+
+==================================================
+  MENSALIDADES E PAGAMENTOS
+==================================================
+  1 - Gerar mensalidades do mês
+  2 - Listar mensalidades pendentes
+  3 - Registar pagamento
+  4 - Anular pagamento
+  5 - Listar pagamentos
+  6 - Eliminar mensalidade pendente
+  0 - Voltar
+Opção: 1
+Mês AAAA-MM [2026-12]: 2026-12
+[OK] 0 mensalidade(s) gerada(s) para 2026-12.
+
+==================================================
+  MENSALIDADES E PAGAMENTOS
+==================================================
+  1 - Gerar mensalidades do mês
+  2 - Listar mensalidades pendentes
+  3 - Registar pagamento
+  4 - Anular pagamento
+  5 - Listar pagamentos
+  6 - Eliminar mensalidade pendente
+  0 - Voltar
+Opção: 2
+Mês AAAA-MM (Enter para todos): 
+ID  Cliente       Plano     Mês      Valor
+--  ------------  --------  -------  -------
+1   Ana Silva     Standard  2026-11  29.90 €
+2   Bruno Costa   Básico    2026-11  21.90 €
+3   Ana Silva     Standard  2026-12  29.90 €
+4   Bruno Costa   Básico    2026-12  21.90 €
+5   Carla Mendes  Premium   2026-12  44.90 €
+
+Total: 5 registo(s).
+
+==================================================
+  MENSALIDADES E PAGAMENTOS
+==================================================
+  1 - Gerar mensalidades do mês
+  2 - Listar mensalidades pendentes
+  3 - Registar pagamento
+  4 - Anular pagamento
+  5 - Listar pagamentos
+  6 - Eliminar mensalidade pendente
+  0 - Voltar
+Opção: 3
+ID da mensalidade: 1
+Data do pagamento AAAA-MM-DD [2026-12-09]: 2999-01-01
+[ERRO] A data não pode ser no futuro.
+Data do pagamento AAAA-MM-DD [2026-12-09]: 2026-11-08
+[OK] Pagamento de 29.90 € registado com sucesso.
+
+==================================================
+  MENSALIDADES E PAGAMENTOS
+==================================================
+  1 - Gerar mensalidades do mês
+  2 - Listar mensalidades pendentes
+  3 - Registar pagamento
+  4 - Anular pagamento
+  5 - Listar pagamentos
+  6 - Eliminar mensalidade pendente
+  0 - Voltar
+Opção: 3
+ID da mensalidade: 1
+Data do pagamento AAAA-MM-DD [2026-12-09]: 2026-11-09
+[ERRO] Esta mensalidade já se encontra paga.
+
+==================================================
+  MENSALIDADES E PAGAMENTOS
+==================================================
+  1 - Gerar mensalidades do mês
+  2 - Listar mensalidades pendentes
+  3 - Registar pagamento
+  4 - Anular pagamento
+  5 - Listar pagamentos
+  6 - Eliminar mensalidade pendente
+  0 - Voltar
+Opção: 3
+ID da mensalidade: 99
+Data do pagamento AAAA-MM-DD [2026-12-09]: 
+[ERRO] Mensalidade não encontrada.
+
+==================================================
+  MENSALIDADES E PAGAMENTOS
+==================================================
+  1 - Gerar mensalidades do mês
+  2 - Listar mensalidades pendentes
+  3 - Registar pagamento
+  4 - Anular pagamento
+  5 - Listar pagamentos
+  6 - Eliminar mensalidade pendente
+  0 - Voltar
+Opção: 3
+ID da mensalidade: 3
+Data do pagamento AAAA-MM-DD [2026-12-09]: 
+[OK] Pagamento de 29.90 € registado com sucesso.
+
+==================================================
+  MENSALIDADES E PAGAMENTOS
+==================================================
+  1 - Gerar mensalidades do mês
+  2 - Listar mensalidades pendentes
+  3 - Registar pagamento
+  4 - Anular pagamento
+  5 - Listar pagamentos
+  6 - Eliminar mensalidade pendente
+  0 - Voltar
+Opção: 3
+ID da mensalidade: 5
+Data do pagamento AAAA-MM-DD [2026-12-09]: 2026-12-02
+[OK] Pagamento de 44.90 € registado com sucesso.
+
+==================================================
+  MENSALIDADES E PAGAMENTOS
+==================================================
+  1 - Gerar mensalidades do mês
+  2 - Listar mensalidades pendentes
+  3 - Registar pagamento
+  4 - Anular pagamento
+  5 - Listar pagamentos
+  6 - Eliminar mensalidade pendente
+  0 - Voltar
+Opção: 4
+ID do pagamento: 5
+Anular este pagamento? (s/n): n
+Operação cancelada.
+
+==================================================
+  MENSALIDADES E PAGAMENTOS
+==================================================
+  1 - Gerar mensalidades do mês
+  2 - Listar mensalidades pendentes
+  3 - Registar pagamento
+  4 - Anular pagamento
+  5 - Listar pagamentos
+  6 - Eliminar mensalidade pendente
+  0 - Voltar
+Opção: 4
+ID do pagamento: 5
+Anular este pagamento? (s/n): s
+[OK] Pagamento anulado; a mensalidade voltou a pendente.
+
+==================================================
+  MENSALIDADES E PAGAMENTOS
+==================================================
+  1 - Gerar mensalidades do mês
+  2 - Listar mensalidades pendentes
+  3 - Registar pagamento
+  4 - Anular pagamento
+  5 - Listar pagamentos
+  6 - Eliminar mensalidade pendente
+  0 - Voltar
+Opção: 4
+ID do pagamento: 5
+Anular este pagamento? (s/n): s
+[ERRO] Só é possível anular pagamentos já efetuados.
+
+==================================================
+  MENSALIDADES E PAGAMENTOS
+==================================================
+  1 - Gerar mensalidades do mês
+  2 - Listar mensalidades pendentes
+  3 - Registar pagamento
+  4 - Anular pagamento
+  5 - Listar pagamentos
+  6 - Eliminar mensalidade pendente
+  0 - Voltar
+Opção: 3
+ID da mensalidade: 5
+Data do pagamento AAAA-MM-DD [2026-12-09]: 2026-12-02
+[OK] Pagamento de 44.90 € registado com sucesso.
+
+==================================================
+  MENSALIDADES E PAGAMENTOS
+==================================================
+  1 - Gerar mensalidades do mês
+  2 - Listar mensalidades pendentes
+  3 - Registar pagamento
+  4 - Anular pagamento
+  5 - Listar pagamentos
+  6 - Eliminar mensalidade pendente
+  0 - Voltar
+Opção: 5
+Estado (pago/pendente, Enter para todos): xpto
+[ERRO] Estado inválido. Use 'pago' ou 'pendente'.
+Estado (pago/pendente, Enter para todos): pago
+Mês AAAA-MM (Enter para todos): 
+ID  Cliente       Mês      Valor    Estado  Data pagamento
+--  ------------  -------  -------  ------  --------------
+3   Ana Silva     2026-12  29.90 €  pago    2026-12-09
+5   Carla Mendes  2026-12  44.90 €  pago    2026-12-02
+1   Ana Silva     2026-11  29.90 €  pago    2026-11-08
+
+Total: 3 registo(s).
+
+==================================================
+  MENSALIDADES E PAGAMENTOS
+==================================================
+  1 - Gerar mensalidades do mês
+  2 - Listar mensalidades pendentes
+  3 - Registar pagamento
+  4 - Anular pagamento
+  5 - Listar pagamentos
+  6 - Eliminar mensalidade pendente
+  0 - Voltar
+Opção: 5
+Estado (pago/pendente, Enter para todos): 
+Mês AAAA-MM (Enter para todos): 
+ID  Cliente       Mês      Valor    Estado    Data pagamento
+--  ------------  -------  -------  --------  --------------
+3   Ana Silva     2026-12  29.90 €  pago      2026-12-09
+4   Bruno Costa   2026-12  21.90 €  pendente  -
+5   Carla Mendes  2026-12  44.90 €  pago      2026-12-02
+1   Ana Silva     2026-11  29.90 €  pago      2026-11-08
+2   Bruno Costa   2026-11  21.90 €  pendente  -
+
+Total: 5 registo(s).
+
+==================================================
+  MENSALIDADES E PAGAMENTOS
+==================================================
+  1 - Gerar mensalidades do mês
+  2 - Listar mensalidades pendentes
+  3 - Registar pagamento
+  4 - Anular pagamento
+  5 - Listar pagamentos
+  6 - Eliminar mensalidade pendente
+  0 - Voltar
+Opção: 6
+ID da mensalidade: 1
+Eliminar esta mensalidade? (s/n): s
+[ERRO] Mensalidade pendente não encontrada (as pagas não podem ser eliminadas).
+
+==================================================
+  MENSALIDADES E PAGAMENTOS
+==================================================
+  1 - Gerar mensalidades do mês
+  2 - Listar mensalidades pendentes
+  3 - Registar pagamento
+  4 - Anular pagamento
+  5 - Listar pagamentos
+  6 - Eliminar mensalidade pendente
+  0 - Voltar
+Opção: 6
+ID da mensalidade: 4
+Eliminar esta mensalidade? (s/n): s
+[OK] Mensalidade eliminada com sucesso.
+
+==================================================
+  MENSALIDADES E PAGAMENTOS
+==================================================
+  1 - Gerar mensalidades do mês
+  2 - Listar mensalidades pendentes
+  3 - Registar pagamento
+  4 - Anular pagamento
+  5 - Listar pagamentos
+  6 - Eliminar mensalidade pendente
+  0 - Voltar
+Opção: 1
+Mês AAAA-MM [2026-12]: 2026-12
+[OK] 1 mensalidade(s) gerada(s) para 2026-12.
+
+==================================================
+  MENSALIDADES E PAGAMENTOS
+==================================================
+  1 - Gerar mensalidades do mês
+  2 - Listar mensalidades pendentes
+  3 - Registar pagamento
+  4 - Anular pagamento
+  5 - Listar pagamentos
+  6 - Eliminar mensalidade pendente
+  0 - Voltar
+Opção: 2
+Mês AAAA-MM (Enter para todos): 2026-12
+ID  Cliente      Plano   Mês      Valor
+--  -----------  ------  -------  -------
+10  Bruno Costa  Básico  2026-12  21.90 €
+
+Total: 1 registo(s).
+
+==================================================
+  MENSALIDADES E PAGAMENTOS
+==================================================
+  1 - Gerar mensalidades do mês
+  2 - Listar mensalidades pendentes
+  3 - Registar pagamento
+  4 - Anular pagamento
+  5 - Listar pagamentos
+  6 - Eliminar mensalidade pendente
+  0 - Voltar
+Opção: 0
+
+==================================================
+  FITMANAGER - GESTÃO DE GINÁSIO
+==================================================
+  1 - Clientes
+  2 - Planos
+  3 - Inscrições
+  4 - Mensalidades e pagamentos
+  5 - Relatórios
+  0 - Sair
+Opção: 0
+
+Até breve!

@@ -1,0 +1,37 @@
+EVIDÊNCIA: Testes automáticos (unittest)
+Comando: python -m unittest discover -s tests -t . -v
+Data de execução: 2026-12-09
+------------------------------------------------------------
+test_atualizar (tests.test_fitmanager.TestClientes.test_atualizar) ... ok
+test_atualizar_inexistente (tests.test_fitmanager.TestClientes.test_atualizar_inexistente) ... ok
+test_eliminar (tests.test_fitmanager.TestClientes.test_eliminar) ... ok
+test_email_duplicado_e_tratado (tests.test_fitmanager.TestClientes.test_email_duplicado_e_tratado) ... ok
+test_inserir_e_consultar (tests.test_fitmanager.TestClientes.test_inserir_e_consultar) ... ok
+test_persistencia_apos_nova_ligacao (tests.test_fitmanager.TestClientes.test_persistencia_apos_nova_ligacao) ... ok
+test_pesquisar (tests.test_fitmanager.TestClientes.test_pesquisar) ... ok
+test_alterar_plano_e_terminar (tests.test_fitmanager.TestInscricoes.test_alterar_plano_e_terminar) ... ok
+test_cliente_ou_plano_inexistente (tests.test_fitmanager.TestInscricoes.test_cliente_ou_plano_inexistente) ... ok
+test_criar_e_listar (tests.test_fitmanager.TestInscricoes.test_criar_e_listar) ... ok
+test_eliminar_cliente_remove_inscricoes_e_pagamentos (tests.test_fitmanager.TestInscricoes.test_eliminar_cliente_remove_inscricoes_e_pagamentos) ... ok
+test_segunda_inscricao_ativa_recusada (tests.test_fitmanager.TestInscricoes.test_segunda_inscricao_ativa_recusada) ... ok
+test_gerar_nao_duplica (tests.test_fitmanager.TestMensalidadesEPagamentos.test_gerar_nao_duplica) ... ok
+test_nao_elimina_mensalidade_paga (tests.test_fitmanager.TestMensalidadesEPagamentos.test_nao_elimina_mensalidade_paga) ... ok
+test_pagamento_inexistente (tests.test_fitmanager.TestMensalidadesEPagamentos.test_pagamento_inexistente) ... ok
+test_plano_sem_inscricoes_tem_receita_zero (tests.test_fitmanager.TestMensalidadesEPagamentos.test_plano_sem_inscricoes_tem_receita_zero) ... ok
+test_registar_e_anular_pagamento (tests.test_fitmanager.TestMensalidadesEPagamentos.test_registar_e_anular_pagamento) ... ok
+test_relatorios (tests.test_fitmanager.TestMensalidadesEPagamentos.test_relatorios) ... ok
+test_crud_basico (tests.test_fitmanager.TestPlanos.test_crud_basico) ... ok
+test_nao_elimina_plano_com_inscricoes (tests.test_fitmanager.TestPlanos.test_nao_elimina_plano_com_inscricoes) ... ok
+test_nome_duplicado (tests.test_fitmanager.TestPlanos.test_nome_duplicado) ... ok
+test_data_nascimento (tests.test_fitmanager.TestValidacoes.test_data_nascimento) ... ok
+test_datas (tests.test_fitmanager.TestValidacoes.test_datas) ... ok
+test_email_valido_e_invalido (tests.test_fitmanager.TestValidacoes.test_email_valido_e_invalido) ... ok
+test_id (tests.test_fitmanager.TestValidacoes.test_id) ... ok
+test_mes_e_preco (tests.test_fitmanager.TestValidacoes.test_mes_e_preco) ... ok
+test_nome (tests.test_fitmanager.TestValidacoes.test_nome) ... ok
+test_telefone (tests.test_fitmanager.TestValidacoes.test_telefone) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.136s
+
+OK

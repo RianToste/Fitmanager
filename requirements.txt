@@ -1,0 +1,2 @@
+# O Fitmanager usa apenas a biblioteca padrão do Python (sqlite3, re, datetime, dataclasses).
+# Não há dependências externas para instalar.

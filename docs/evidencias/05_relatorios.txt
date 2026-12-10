@@ -1,0 +1,134 @@
+EVIDÊNCIA: Relatórios (R9)
+Resumo geral, balanço mensal, mensalidades em atraso e receita por plano. Executado numa nova sessão, o que também comprova a persistência dos dados (R8).
+Execução real do programa (python main.py) com respostas simuladas; o texto a seguir a cada pergunta é o que o utilizador escreveu.
+Data de execução: 2026-12-09
+------------------------------------------------------------
+
+==================================================
+  FITMANAGER - GESTÃO DE GINÁSIO
+==================================================
+  1 - Clientes
+  2 - Planos
+  3 - Inscrições
+  4 - Mensalidades e pagamentos
+  5 - Relatórios
+  0 - Sair
+Opção: 5
+
+==================================================
+  RELATÓRIOS
+==================================================
+  1 - Resumo geral
+  2 - Balanço mensal
+  3 - Mensalidades em atraso
+  4 - Receita por plano
+  0 - Voltar
+Opção: 1
+
+==================================================
+  RESUMO GERAL
+==================================================
+Clientes registados      : 3
+Planos disponíveis       : 3
+Inscrições ativas        : 3
+Receita mensal prevista  : 96.70 €
+
+==================================================
+  RELATÓRIOS
+==================================================
+  1 - Resumo geral
+  2 - Balanço mensal
+  3 - Mensalidades em atraso
+  4 - Receita por plano
+  0 - Voltar
+Opção: 2
+Mês AAAA-MM [2026-12]: 
+
+==================================================
+  BALANÇO DE 2026-12
+==================================================
+Mensalidades pagas       : 2 (74.80 €)
+Mensalidades pendentes   : 1 (21.90 €)
+Taxa de cobrança         : 66.7%
+
+==================================================
+  RELATÓRIOS
+==================================================
+  1 - Resumo geral
+  2 - Balanço mensal
+  3 - Mensalidades em atraso
+  4 - Receita por plano
+  0 - Voltar
+Opção: 2
+Mês AAAA-MM [2026-12]: 2026-11
+
+==================================================
+  BALANÇO DE 2026-11
+==================================================
+Mensalidades pagas       : 1 (29.90 €)
+Mensalidades pendentes   : 1 (21.90 €)
+Taxa de cobrança         : 50.0%
+
+==================================================
+  RELATÓRIOS
+==================================================
+  1 - Resumo geral
+  2 - Balanço mensal
+  3 - Mensalidades em atraso
+  4 - Receita por plano
+  0 - Voltar
+Opção: 3
+
+==================================================
+  MENSALIDADES EM ATRASO
+==================================================
+Cliente      Telefone   Mês      Valor
+-----------  ---------  -------  -------
+Bruno Costa  965432109  2026-11  21.90 €
+
+Total: 1 registo(s).
+Valor total em atraso: 21.90 €
+
+==================================================
+  RELATÓRIOS
+==================================================
+  1 - Resumo geral
+  2 - Balanço mensal
+  3 - Mensalidades em atraso
+  4 - Receita por plano
+  0 - Voltar
+Opção: 4
+
+==================================================
+  RECEITA POR PLANO
+==================================================
+Plano     Inscrições ativas  Receita mensal
+--------  -----------------  --------------
+Básico    1                  21.90 €
+Standard  1                  29.90 €
+Premium   1                  44.90 €
+
+Total: 3 registo(s).
+
+==================================================
+  RELATÓRIOS
+==================================================
+  1 - Resumo geral
+  2 - Balanço mensal
+  3 - Mensalidades em atraso
+  4 - Receita por plano
+  0 - Voltar
+Opção: 0
+
+==================================================
+  FITMANAGER - GESTÃO DE GINÁSIO
+==================================================
+  1 - Clientes
+  2 - Planos
+  3 - Inscrições
+  4 - Mensalidades e pagamentos
+  5 - Relatórios
+  0 - Sair
+Opção: 0
+
+Até breve!
